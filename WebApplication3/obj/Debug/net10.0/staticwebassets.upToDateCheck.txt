@@ -1,0 +1,17 @@
+wwwroot\assets\css\main.css
+wwwroot\assets\images\cat1.jpg
+wwwroot\assets\images\cat2.jpg
+wwwroot\assets\images\cat3.jpg
+wwwroot\assets\images\h1_hero (1).jpg
+wwwroot\assets\images\header_icon.png
+wwwroot\assets\images\hero_man.png
+wwwroot\assets\images\logo.png
+wwwroot\assets\images\product1.png
+wwwroot\assets\images\product2.png
+wwwroot\assets\images\product3.png
+wwwroot\assets\images\product4.png
+wwwroot\assets\images\product5.png
+wwwroot\assets\images\product6.png
+wwwroot\assets\scss\main.scss
+wwwroot\assets\scss\pages\_home.scss
+C:\Users\Evening\source\repos\WebApplication3\WebApplication3\wwwroot\assets\css\main.css
